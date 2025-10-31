@@ -1,12 +1,12 @@
 <template>
-    <section id="servicos" class="py-20 bg-advocacia-cinza-claro">
+    <section id="servicos" class="py-20" style="background: linear-gradient(to bottom, #364d40, #95744f);">
         <div class="w-full" style="padding-left: 12%; padding-right: 12%;">
             <!-- Section Header -->
             <div class="text-center mb-16">
-                <h2 class="text-4xl lg:text-5xl font-bold text-advocacia-azul-principal mb-6">
+                <h2 class="text-4xl lg:text-5xl font-bold text-white mb-6">
                     Nossos Serviços
                 </h2>
-                <p class="text-xl text-advocacia-cinza-medio max-w-3xl mx-auto">
+                <p class="text-xl text-gray-200 max-w-3xl mx-auto">
                     Oferecemos soluções jurídicas completas e personalizadas para atender 
                     todas as suas necessidades legais com excelência e eficiência.
                 </p>
@@ -223,10 +223,10 @@
 
             <!-- CTA Section -->
             <div class="text-center mt-16">
-                <h3 class="text-2xl font-bold text-advocacia-azul-principal mb-4">
+                <h3 class="text-2xl font-bold text-white mb-4">
                     Precisa de Ajuda Jurídica?
                 </h3>
-                <p class="text-advocacia-cinza-medio mb-8">
+                <p class="text-gray-200 mb-8">
                     Entre em contato conosco e receba uma consultoria personalizada
                 </p>
                 <button class="bg-advocacia-dourado-principal hover:bg-advocacia-dourado-hover text-advocacia-azul-principal px-8 py-4 rounded-lg font-semibold text-lg transition-colors">

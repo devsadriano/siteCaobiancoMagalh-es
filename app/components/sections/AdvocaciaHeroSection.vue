@@ -34,8 +34,8 @@
 
         <!-- Video Background - Começa junto com o texto -->
         <div class="absolute inset-0 z-0">
-            <!-- Fundo branco à esquerda -->
-            <div class="absolute inset-0 bg-white"></div>
+            <!-- Fundo verde escuro à esquerda -->
+            <div class="absolute inset-0" style="background-color: #364d40;"></div>
             
             <!-- Container do vídeo com gradiente -->
             <div class="absolute inset-0">
@@ -49,15 +49,15 @@
                     Seu navegador não suporta vídeos HTML5.
                 </video>
                 
-                <!-- Gradiente que cobre todo o vídeo: totalmente branco à esquerda (0% opacidade no vídeo), transparente à direita (100% opacidade no vídeo) -->
+                <!-- Gradiente que cobre todo o vídeo: totalmente verde escuro à esquerda, transparente à direita -->
                 <div class="absolute inset-0" style="background: linear-gradient(to right, 
-                    rgba(255,255,255,1) 0%, 
-                    rgba(255,255,255,1) 40%, 
-                    rgba(255,255,255,0.85) 45%, 
-                    rgba(255,255,255,0.6) 50%, 
-                    rgba(255,255,255,0.35) 55%, 
-                    rgba(255,255,255,0.15) 60%, 
-                    rgba(255,255,255,0.05) 65%, 
+                    rgba(54,77,64,1) 0%, 
+                    rgba(54,77,64,1) 40%, 
+                    rgba(54,77,64,0.85) 45%, 
+                    rgba(54,77,64,0.6) 50%, 
+                    rgba(54,77,64,0.35) 55%, 
+                    rgba(54,77,64,0.15) 60%, 
+                    rgba(54,77,64,0.05) 65%, 
                     transparent 70%);"></div>
             </div>
         </div>
@@ -74,12 +74,12 @@
                     <!-- Left Content - Texto principal com espaçamento -->
                     <div style="color: #47524d;">
                         <!-- Texto principal -->
-                        <h1 class="text-5xl lg:text-6xl font-bold leading-tight mb-6" style="color: #47524d;">
+                        <h1 class="text-5xl lg:text-6xl font-bold leading-tight mb-6" style="color: #ffffff;">
                             "Não vendemos resultado. Vendemos Técnica. <span style="color: #95744f;">E nossa Técnica geralmente dá Resultado.</span>"
                         </h1>
                         
                         <!-- Descriptive Text -->
-                        <p class="text-sm leading-relaxed" style="color: #47524d;">
+                        <p class="text-sm leading-relaxed" style="color: #ffffff;">
                             O Escritório <span class="font-semibold" style="color: #95744f;">Farenzena Franco Advogados Associados</span> defende pessoas físicas e jurídicas através de defesas administrativas e judiciais elaboradas a partir da perfeição e excelência, com refinamento, elegância e identidade jurídica, na busca incessante pela resultado, cujo objetivo final é a satisfação do cliente.
                         </p>
                     </div>

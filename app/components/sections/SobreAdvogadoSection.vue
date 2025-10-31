@@ -1,18 +1,18 @@
 <template>
-    <section id="sobre" class="py-20 bg-white">
+    <section id="sobre" class="py-20" style="background: linear-gradient(to bottom, #95744f, #364d40);">
         <div class="w-full" style="padding-left: 12%; padding-right: 12%;">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                 <!-- Left Content -->
                 <div>
-                    <h2 class="text-4xl lg:text-5xl font-bold text-advocacia-azul-principal mb-6">
+                    <h2 class="text-4xl lg:text-5xl font-bold text-white mb-6">
                         Sobre Caobianco & Magalhães
                     </h2>
-                    <p class="text-xl text-advocacia-cinza-medio mb-6">
+                    <p class="text-xl text-gray-200 mb-6">
                         Com sólida experiência em advocacia, o escritório Caobianco & Magalhães 
                         tem se dedicado a oferecer soluções jurídicas de excelência, 
                         sempre priorizando os interesses e direitos dos seus clientes.
                     </p>
-                    <p class="text-advocacia-cinza-medio mb-8">
+                    <p class="text-gray-200 mb-8">
                         Escritório especializado em diversas áreas do Direito, 
                         com profissionais qualificados e comprometidos com resultados. 
                         Membros ativos da OAB, oferecendo segurança jurídica e excelência em serviços.
@@ -26,7 +26,7 @@
                                     <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
                                 </svg>
                             </div>
-                            <span class="text-advocacia-cinza-escuro font-semibold">Formação Jurídica de Excelência</span>
+                            <span class="text-white font-semibold">Formação Jurídica de Excelência</span>
                         </div>
                         <div class="flex items-center">
                             <div class="w-8 h-8 bg-advocacia-dourado-principal rounded-full flex items-center justify-center mr-4">
@@ -34,7 +34,7 @@
                                     <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
                                 </svg>
                             </div>
-                            <span class="text-advocacia-cinza-escuro font-semibold">OAB/SP - Escritório Ativo</span>
+                            <span class="text-white font-semibold">OAB/SP - Escritório Ativo</span>
                         </div>
                         <div class="flex items-center">
                             <div class="w-8 h-8 bg-advocacia-dourado-principal rounded-full flex items-center justify-center mr-4">
@@ -42,7 +42,7 @@
                                     <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
                                 </svg>
                             </div>
-                            <span class="text-advocacia-cinza-escuro font-semibold">Especialização em Direito Civil e Empresarial</span>
+                            <span class="text-white font-semibold">Especialização em Direito Civil e Empresarial</span>
                         </div>
                         <div class="flex items-center">
                             <div class="w-8 h-8 bg-advocacia-dourado-principal rounded-full flex items-center justify-center mr-4">
@@ -50,7 +50,7 @@
                                     <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
                                 </svg>
                             </div>
-                            <span class="text-advocacia-cinza-escuro font-semibold">MBA em Gestão Jurídica</span>
+                            <span class="text-white font-semibold">MBA em Gestão Jurídica</span>
                         </div>
                     </div>
                 </div>
