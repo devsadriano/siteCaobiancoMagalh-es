@@ -1,9 +1,9 @@
 <template>
     <section id="sobre" class="py-20" style="background: linear-gradient(to bottom, #95744f, #364d40);">
         <div class="w-full" style="padding-left: 12%; padding-right: 12%;">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
                 <!-- Left Content -->
-                <div>
+                <div class="min-h-[600px] flex flex-col justify-center">
                     <h2 class="text-4xl lg:text-5xl font-bold text-white mb-6">
                         Sobre Caobianco & Magalhães
                     </h2>
@@ -56,9 +56,9 @@
                 </div>
 
                 <!-- Right Content -->
-                <div class="relative">
-                    <div class="bg-[#344b3e] rounded-2xl p-8 text-white">
-                        <div class="aspect-square bg-[#344b3e] rounded-xl overflow-hidden mb-6 flex items-center justify-center">
+                <div class="relative h-full">
+                    <div class="bg-[#344b3e] rounded-2xl p-8 text-white h-[600px] flex flex-col">
+                        <div class="aspect-square bg-[#344b3e] rounded-xl overflow-hidden mb-6 flex items-center justify-center flex-grow">
                             <transition name="fade" mode="out-in">
                                 <img
                                     :key="slides[currentSlide].image"
@@ -94,7 +94,7 @@
                         </div>
 
                         <!-- Controls -->
-                        <div class="flex items-center justify-between mt-6">
+                        <div class="flex items-center justify-between mt-auto pt-6">
                             <button
                                 type="button"
                                 @click="prevSlide"

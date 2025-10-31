@@ -229,7 +229,7 @@
                 <p class="text-gray-200 mb-8">
                     Entre em contato conosco e receba uma consultoria personalizada
                 </p>
-                <button class="bg-advocacia-dourado-principal hover:bg-advocacia-dourado-hover text-advocacia-azul-principal px-8 py-4 rounded-lg font-semibold text-lg transition-colors">
+                <button class="px-8 py-4 rounded-lg font-semibold text-lg transition-colors text-white" style="background-color: #364d40;" onmouseover="this.style.backgroundColor='#2d3d34'" onmouseout="this.style.backgroundColor='#364d40'">
                     Fale Conosco Agora
                 </button>
             </div>
